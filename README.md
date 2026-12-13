@@ -14,7 +14,6 @@ To preview locally: `python3 -m http.server` and open http://localhost:8000.
 
 ## Still to fill in
 
-- Email address (`mailto:you@example.com`, two places in `index.html`)
-- `cv.pdf` in the repository root
-- LeetCode profile URL (`leetcode.com/u/your-handle`)
 - Formspree form id (`YOUR_FORM_ID`) for the contact form
+
+`cv.pdf` is generated from an HTML CV with headless Chrome (`--print-to-pdf`).
