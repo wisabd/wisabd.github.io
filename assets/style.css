@@ -198,3 +198,11 @@ form .btn{align-self:flex-start;cursor:pointer;font-family:inherit}
 }
 .avatar{width:132px;height:132px;border-radius:50%;object-fit:cover;background:#fff;box-shadow:0 0 0 6px var(--bg),0 0 0 7px var(--line)}
 .tl-links{margin-top:12px}
+.subhead{font-size:13px;font-family:var(--mono);text-transform:uppercase;letter-spacing:.1em;color:var(--soft);font-weight:500;margin:6px 0 16px}
+.pls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 40px;margin-bottom:40px}
+.pl-top{display:flex;justify-content:space-between;font-size:15px;margin-bottom:8px}
+.pl-top strong{font-family:var(--mono);font-size:13px;color:var(--accent)}
+.pbar{height:8px;border-radius:999px;background:var(--line);overflow:hidden}
+.pbar span{display:block;height:100%;width:0;background:var(--accent);border-radius:999px;transition:width 1.2s ease}
+@media (prefers-reduced-motion:reduce){.pbar span{transition:none}}
+@media (max-width:900px){.pls{grid-template-columns:1fr}}
