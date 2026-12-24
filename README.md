@@ -6,7 +6,8 @@ Plain static HTML and CSS, no build step:
 
 - `index.html`: the portfolio page
 - `blog/index.html`: study notes index
-- `assets/site.css` and `assets/media/`: styles and self-hosted fonts (Inter, JetBrains Mono)
+- `assets/style.css`, `assets/site.js`: styles, theme toggle, project filters, section highlighting
+- `assets/media/`: self-hosted fonts (Inter, JetBrains Mono, Fraunces; all SIL OFL)
 
 Pushing to `main` runs `.github/workflows/` which publishes the repository root to the `gh-pages` branch.
 
