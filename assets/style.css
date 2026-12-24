@@ -206,3 +206,9 @@ form .btn{align-self:flex-start;cursor:pointer;font-family:inherit}
 .pbar span{display:block;height:100%;width:0;background:var(--accent);border-radius:999px;transition:width 1.2s ease}
 @media (prefers-reduced-motion:reduce){.pbar span{transition:none}}
 @media (max-width:900px){.pls{grid-template-columns:1fr}}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.form-status{font-size:14.5px;min-height:1.4em;color:var(--soft)}
+.form-status.ok{color:var(--accent);font-weight:600}
+.form-status.err{color:var(--warm);font-weight:600}
+.form-status a{color:inherit}
+form button[disabled]{opacity:.6;cursor:wait}
