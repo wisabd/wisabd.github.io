@@ -27,6 +27,31 @@
     });
   });
 
+  var form = document.getElementById('contactForm');
+  if (form) {
+    var status = form.querySelector('.form-status');
+    var btn = form.querySelector('button[type="submit"]');
+    var fallback = ' You can also email me at <a href="mailto:' + 'wisal.abdullah.m' + '@' + 'gmail.com">' + 'wisal.abdullah.m' + '@' + 'gmail.com</a>.';
+    function say(cls, html) { status.className = 'form-status ' + cls; status.innerHTML = html; }
+    form.addEventListener('submit', function (ev) {
+      ev.preventDefault();
+      if (!form.checkValidity()) { say('err', 'Please fill in your name, a valid email and a message.'); form.reportValidity(); return; }
+      if (form.action.indexOf('YOUR_FORM_ID') !== -1) { say('err', 'The form is not connected yet.' + fallback); return; }
+      btn.disabled = true; btn.textContent = 'Sending…'; say('', '');
+      fetch(form.action, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } })
+        .then(function (r) { return r.json().catch(function () { return {}; }).then(function (d) { return { ok: r.ok, d: d }; }); })
+        .then(function (res) {
+          if (res.ok) { form.reset(); say('ok', 'Thanks, your message was sent. I will reply by email soon.'); }
+          else {
+            var msg = (res.d && res.d.errors && res.d.errors.length) ? res.d.errors.map(function (e) { return e.message; }).join(' ') : 'Something went wrong.';
+            say('err', msg + fallback);
+          }
+        })
+        .catch(function () { say('err', 'Could not reach the server. Check your connection and try again.' + fallback); })
+        .then(function () { btn.disabled = false; btn.textContent = 'Send message'; });
+    });
+  }
+
   var links = {};
   document.querySelectorAll('.side nav a').forEach(function (a) { links[a.getAttribute('href').slice(1)] = a; });
   if (!('IntersectionObserver' in window)) {
