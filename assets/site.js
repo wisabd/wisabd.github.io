@@ -47,7 +47,6 @@
     entries.forEach(function (e) {
       if (!e.isIntersecting) return;
       e.target.classList.add('in');
-      e.target.querySelectorAll('.bar span[data-w]').forEach(function (s) { s.style.width = s.dataset.w; });
       rv.unobserve(e.target);
     });
   }, { threshold: 0.12 });
