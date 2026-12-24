@@ -19,7 +19,7 @@
 <div class="topbar"><strong>Wisal Abdullah</strong><button type="button" id="menuBtn" aria-expanded="false" aria-controls="side">Menu</button></div>
 
 <aside class="side" id="side">
-  <div class="monogram" aria-hidden="true">WA</div>
+  <img class="avatar" src="assets/photo.jpg" alt="Muhammad Wisal Abdullah" width="132" height="132">
   <h1>Muhammad Wisal Abdullah</h1>
   <div class="role"><b>AI Application Engineer</b><br>Daejeon, Korea</div>
   <nav aria-label="Sections">
@@ -98,15 +98,6 @@
       </div>
     </article>
     <article class="proj" data-c="ai">
-      <div class="cover"><span class="big">法</span><span class="tag wip">Building</span></div>
-      <div class="in">
-        <h3>Korean Law Guide for Foreigners</h3>
-        <p>Plain-English answers to visa, employment and lease questions, citing the Korean statute articles each answer relies on.</p>
-        <ul><li>Statutes split by article, embedded and retrieved</li><li>Evaluated for citation accuracy, answer quality, cost and latency</li></ul>
-        <div class="chips"><span class="chip">FastAPI</span><span class="chip">pgvector</span><span class="chip">Embeddings</span></div>
-      </div>
-    </article>
-    <article class="proj" data-c="ai">
       <div class="cover"><span class="big">RAG</span><small>FastAPI · OCR · PostgreSQL</small></div>
       <div class="in">
         <h3>Korean document Q&amp;A</h3>
@@ -128,6 +119,7 @@
       <div class="in">
         <h3>School upgrade dashboard</h3>
         <p>Geospatial dashboard that identified 470+ middle-to-high and 4,777 primary-to-middle upgrade candidates.</p>
+        <div class="links"><a href="https://github.com/wisabd/SchoolLocationProject-Python-MYSQL" target="_blank" rel="noreferrer">Code →</a></div>
         <div class="chips"><span class="chip">Streamlit</span><span class="chip">Folium</span><span class="chip">GeoPandas</span><span class="chip">MySQL</span></div>
       </div>
     </article>
@@ -174,13 +166,17 @@
   <h2>Work experience</h2>
   <div class="tl">
     <div class="ti"><div class="ti-top"><h3>Founder and Developer</h3><span class="when">Sep 2026 – Present</span></div><div class="org">한자하자 Hanja Haja · self-employed</div>
-      <ul><li>Built and deployed an AI Korean tutor with a RAG mistake explainer and a 25-scenario role-play agent</li><li>Logged tokens, cost and latency for every AI call, with per-user spending limits</li></ul></div>
+      <ul><li>Built and deployed an AI Korean tutor with a RAG mistake explainer and a 25-scenario role-play agent</li><li>Logged tokens, cost and latency for every AI call, with per-user spending limits</li></ul>
+      <div class="links tl-links"><a href="https://github.com/wisabd/hanja-haja" target="_blank" rel="noreferrer">Code →</a></div></div>
     <div class="ti"><div class="ti-top"><h3>Research Software Contractor</h3><span class="when">Jan 2026 – Jun 2026</span></div><div class="org">NANOTAM, Bilkent University · remote, for PHOTINDE</div>
-      <ul><li>Built a QEC simulation service with a FastAPI backend and Python SDK; it became the MVP of PHOTINDE's xTINDE product</li></ul></div>
+      <ul><li>Built a QEC simulation service with a FastAPI backend and Python SDK; it became the MVP of PHOTINDE's xTINDE product</li></ul>
+      <div class="links tl-links"><a href="https://github.com/wisabd/BBSim" target="_blank" rel="noreferrer">Code →</a></div></div>
     <div class="ti"><div class="ti-top"><h3>Data Analyst</h3><span class="when">Aug 2025 – Oct 2026</span></div><div class="org">PMIU–PESRP, School Education Department, Government of Punjab</div>
-      <ul><li>Built a FastAPI service for perceptual-hash duplicate-image detection over 1.2 million images, flagging about 11,000 fraudulent entries; in use for 7,007 schools</li><li>Built an LLM-powered OCR pipeline to extract structured data from scanned records</li><li>Built a geospatial school upgrade dashboard over 48,473 schools and 11M+ students</li></ul></div>
+      <ul><li>Built a FastAPI service for perceptual-hash duplicate-image detection over 1.2 million images, flagging about 11,000 fraudulent entries; in use for 7,007 schools</li><li>Built an LLM-powered OCR pipeline to extract structured data from scanned records</li><li>Built a geospatial school upgrade dashboard over 48,473 schools and 11M+ students</li></ul>
+      <div class="links tl-links"><a href="https://github.com/wisabd/DuplicateImages" target="_blank" rel="noreferrer">Duplicate detection code →</a><a href="https://github.com/wisabd/SchoolLocationProject-Python-MYSQL" target="_blank" rel="noreferrer">Dashboard code →</a></div></div>
     <div class="ti past"><div class="ti-top"><h3>Graduate Research Assistant</h3><span class="when">Jul 2024 – Mar 2025</span></div><div class="org">ATLAS Collaboration, INFN Bologna</div>
-      <ul><li>Tuned BoloGAN, a conditional WGAN-GP for fast calorimeter simulation, on CERN's batch computing system</li><li>Improved reduced χ² against Geant4 by about 28%, generating showers in under 70 ms versus about 10 s for full simulation</li><li>Built a containerized evaluation pipeline; the model was adopted by the ATLAS Bologna group</li></ul></div>
+      <ul><li>Tuned BoloGAN, a conditional WGAN-GP for fast calorimeter simulation, on CERN's batch computing system</li><li>Improved reduced χ² against Geant4 by about 28%, generating showers in under 70 ms versus about 10 s for full simulation</li><li>Built a containerized evaluation pipeline; the model was adopted by the ATLAS Bologna group</li></ul>
+      <div class="links tl-links"><a href="https://github.com/wisabd/BolognaGAN" target="_blank" rel="noreferrer">Code →</a></div></div>
     <div class="ti past"><div class="ti-top"><h3>Data Analyst Developer</h3><span class="when">Aug 2022 – Aug 2023</span></div><div class="org">iOPTIME Pvt Ltd · remote, Islamabad</div>
       <ul><li>Integrated an LLM into a health question-answering app and deployed it with Streamlit</li></ul></div>
     <div class="ti past"><div class="ti-top"><h3>Research Assistant</h3><span class="when">2018 – 2019</span></div><div class="org">Biomedical Microsystems Lab, KAIST · Daejeon</div>
@@ -248,7 +244,6 @@
   <div class="notes">
     <div class="note"><span class="cat">System design</span><h3>Back-of-the-envelope estimates for LLM apps</h3><p>Tokens, requests per second and monthly cost.</p><div class="soon">Coming soon</div></div>
     <div class="note"><span class="cat">Applied AI</span><h3>Choosing an LLM for Korean: what my evaluation showed</h3><p>Accuracy, natural Korean, cost and latency on a fixed test set.</p><div class="soon">Coming soon</div></div>
-    <div class="note"><span class="cat">Applied AI</span><h3>RAG over Korean law: chunking by article</h3><p>Why statute structure beats fixed-size chunks.</p><div class="soon">Coming soon</div></div>
   </div>
   <a class="more" href="blog/index.html">All notes →</a>
 </section>
