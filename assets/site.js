@@ -31,6 +31,7 @@
   document.querySelectorAll('.side nav a').forEach(function (a) { links[a.getAttribute('href').slice(1)] = a; });
   if (!('IntersectionObserver' in window)) {
     document.querySelectorAll('.rv').forEach(function (el) { el.classList.add('in'); });
+    document.querySelectorAll('.pbar span[data-w]').forEach(function (b) { b.style.width = b.dataset.w; });
     return;
   }
   var spy = new IntersectionObserver(function (entries) {
@@ -47,6 +48,7 @@
     entries.forEach(function (e) {
       if (!e.isIntersecting) return;
       e.target.classList.add('in');
+      e.target.querySelectorAll('.pbar span[data-w]').forEach(function (b) { b.style.width = b.dataset.w; });
       rv.unobserve(e.target);
     });
   }, { threshold: 0.12 });
