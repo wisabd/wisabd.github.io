@@ -201,3 +201,5 @@ form .btn{align-self:flex-start;cursor:pointer;font-family:inherit}
   .focus,.lc,.langs,.contact{grid-template-columns:1fr}
   .awards li{grid-template-columns:1fr;gap:4px}
 }
+.avatar{width:132px;height:132px;border-radius:50%;object-fit:cover;background:#fff;box-shadow:0 0 0 6px var(--bg),0 0 0 7px var(--line)}
+.tl-links{margin-top:12px}
