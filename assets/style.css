@@ -212,3 +212,16 @@ form .btn{align-self:flex-start;cursor:pointer;font-family:inherit}
 .form-status.err{color:var(--warm);font-weight:600}
 .form-status a{color:inherit}
 form button[disabled]{opacity:.6;cursor:wait}
+
+/* Language switch and Korean typography */
+.lang-sw{display:flex;gap:8px;justify-content:center;align-items:center;margin-top:16px;font-size:12.5px;color:var(--dim)}
+.lang-sw a{text-decoration:none;color:var(--soft);padding:3px 2px;border-bottom:2px solid transparent}
+.lang-sw a:hover{color:var(--ink)}
+.lang-sw a[aria-current]{color:var(--ink);font-weight:600;border-bottom-color:var(--accent)}
+.tb-r{display:flex;align-items:center;gap:12px}
+.lang-sw.tb{margin:0;font-size:13px}
+.lang-sw.tb a{color:var(--accent);font-weight:600}
+html[lang="ko"]{--mono:"JetBrains Mono","Apple SD Gothic Neo","Malgun Gothic","맑은 고딕","Noto Sans KR",ui-monospace,monospace;--sans:"Inter Variable","Pretendard Variable",Pretendard,"Apple SD Gothic Neo","Malgun Gothic","맑은 고딕","Noto Sans KR",system-ui,sans-serif;--serif:"Fraunces Variable","Pretendard Variable",Pretendard,"Apple SD Gothic Neo","Malgun Gothic","맑은 고딕","Noto Sans KR",sans-serif}
+html[lang="ko"] body{word-break:keep-all;overflow-wrap:break-word}
+html[lang="ko"] .sec h2,html[lang="ko"] .side h1{letter-spacing:-.025em}
+html[lang="ko"] .side .role,html[lang="ko"] .side nav a,html[lang="ko"] .label{letter-spacing:.06em}

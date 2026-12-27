@@ -1,6 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://wisabd.github.io/</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://wisabd.github.io/blog/</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://wisabd.github.io/cv.pdf</loc><lastmod>2026-12-24</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://wisabd.github.io/</loc><lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://wisabd.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wisabd.github.io/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wisabd.github.io/"/>
+  </url>
+  <url><loc>https://wisabd.github.io/en/</loc><lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://wisabd.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wisabd.github.io/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wisabd.github.io/"/>
+  </url>
+  <url><loc>https://wisabd.github.io/blog/</loc><lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://wisabd.github.io/blog/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wisabd.github.io/en/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wisabd.github.io/blog/"/>
+  </url>
+  <url><loc>https://wisabd.github.io/en/blog/</loc><lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://wisabd.github.io/blog/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wisabd.github.io/en/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wisabd.github.io/blog/"/>
+  </url>
+  <url><loc>https://wisabd.github.io/cv.pdf</loc><lastmod>2026-12-27</lastmod></url>
 </urlset>

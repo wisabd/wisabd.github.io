@@ -4,8 +4,11 @@ Personal portfolio of Muhammad Wisal Abdullah, served at https://wisabd.github.i
 
 Plain static HTML and CSS, no build step:
 
-- `index.html`: the portfolio page
-- `blog/index.html`: study notes index
+- `index.html`: the portfolio page in Korean (default, `/`)
+- `en/index.html`: the same page in English (`/en/`)
+- `blog/index.html`, `en/blog/index.html`: study notes index, Korean and English
+
+The two languages are separate pages linked with `hreflang` tags and a 한국어 / English switch in the sidebar. When you change content, change both pages. `assets/site.js` picks its form and button text from the page's `lang` attribute.
 - `assets/style.css`, `assets/site.js`: styles, theme toggle, project filters, section highlighting
 - `assets/media/`: self-hosted fonts (Inter, JetBrains Mono, Fraunces; all SIL OFL)
 

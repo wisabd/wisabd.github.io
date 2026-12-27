@@ -1,7 +1,27 @@
 (function () {
   var root = document.documentElement;
+  var KO = (root.lang || '').indexOf('ko') === 0;
+  var T = KO ? {
+    dark: '다크 모드', light: '라이트 모드',
+    fill: '이름, 올바른 이메일, 메시지를 모두 입력해 주세요.',
+    notConnected: '문의 양식이 아직 연결되지 않았습니다.',
+    sending: '보내는 중…', send: '메시지 보내기',
+    sent: '메시지가 전송되었습니다. 곧 이메일로 답장드리겠습니다.',
+    failed: '문제가 발생했습니다.',
+    offline: '서버에 연결할 수 없습니다. 인터넷 연결을 확인하고 다시 시도해 주세요.',
+    also: ' 이메일로도 연락하실 수 있습니다: '
+  } : {
+    dark: 'Dark mode', light: 'Light mode',
+    fill: 'Please fill in your name, a valid email and a message.',
+    notConnected: 'The form is not connected yet.',
+    sending: 'Sending…', send: 'Send message',
+    sent: 'Thanks, your message was sent. I will reply by email soon.',
+    failed: 'Something went wrong.',
+    offline: 'Could not reach the server. Check your connection and try again.',
+    also: ' You can also email me at '
+  };
   var themeBtn = document.getElementById('themeBtn');
-  function label() { themeBtn.textContent = root.dataset.theme === 'dark' ? 'Light mode' : 'Dark mode'; }
+  function label() { themeBtn.textContent = root.dataset.theme === 'dark' ? T.light : T.dark; }
   label();
   themeBtn.addEventListener('click', function () {
     root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
@@ -31,24 +51,24 @@
   if (form) {
     var status = form.querySelector('.form-status');
     var btn = form.querySelector('button[type="submit"]');
-    var fallback = ' You can also email me at <a href="mailto:' + 'wisal.abdullah.m' + '@' + 'gmail.com">' + 'wisal.abdullah.m' + '@' + 'gmail.com</a>.';
+    var fallback = T.also + '<a href="mailto:' + 'wisal.abdullah.m' + '@' + 'gmail.com">' + 'wisal.abdullah.m' + '@' + 'gmail.com</a>.';
     function say(cls, html) { status.className = 'form-status ' + cls; status.innerHTML = html; }
     form.addEventListener('submit', function (ev) {
       ev.preventDefault();
-      if (!form.checkValidity()) { say('err', 'Please fill in your name, a valid email and a message.'); form.reportValidity(); return; }
-      if (form.action.indexOf('YOUR_FORM_ID') !== -1) { say('err', 'The form is not connected yet.' + fallback); return; }
-      btn.disabled = true; btn.textContent = 'Sending…'; say('', '');
+      if (!form.checkValidity()) { say('err', T.fill); form.reportValidity(); return; }
+      if (form.action.indexOf('YOUR_FORM_ID') !== -1) { say('err', T.notConnected + fallback); return; }
+      btn.disabled = true; btn.textContent = T.sending; say('', '');
       fetch(form.action, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } })
         .then(function (r) { return r.json().catch(function () { return {}; }).then(function (d) { return { ok: r.ok, d: d }; }); })
         .then(function (res) {
-          if (res.ok) { form.reset(); say('ok', 'Thanks, your message was sent. I will reply by email soon.'); }
+          if (res.ok) { form.reset(); say('ok', T.sent); }
           else {
-            var msg = (res.d && res.d.errors && res.d.errors.length) ? res.d.errors.map(function (e) { return e.message; }).join(' ') : 'Something went wrong.';
+            var msg = (res.d && res.d.errors && res.d.errors.length) ? res.d.errors.map(function (e) { return e.message; }).join(' ') : T.failed;
             say('err', msg + fallback);
           }
         })
-        .catch(function () { say('err', 'Could not reach the server. Check your connection and try again.' + fallback); })
-        .then(function () { btn.disabled = false; btn.textContent = 'Send message'; });
+        .catch(function () { say('err', T.offline + fallback); })
+        .then(function () { btn.disabled = false; btn.textContent = T.send; });
     });
   }
 
