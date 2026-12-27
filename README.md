@@ -16,4 +16,4 @@ To preview locally: `python3 -m http.server` and open http://localhost:8000.
 ## Still to fill in
 
 
-`cv.pdf` is generated from an HTML CV with headless Chrome (`--print-to-pdf`).
+`cv.pdf` is the Korean 이력서, generated as a .docx with python-docx and converted to PDF with LibreOffice (Korean font: NanumGothic). The public copy has no phone number.
